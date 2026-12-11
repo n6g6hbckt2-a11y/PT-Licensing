@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,19 +13,41 @@
   <meta property="og:url" content="https://www.ptlicensing.co.uk/contact.html">
   <meta property="og:image" content="https://www.ptlicensing.co.uk/assets/pt-licensing-logo.png">
   <meta property="og:locale" content="en_GB">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.ptlicensing.co.uk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact",
+      "item": "https://www.ptlicensing.co.uk/contact.html"
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container">
-      <a href="/" class="site-name"><img src="assets/pt-licensing-icon.png" alt="" class="site-logo" width="40" height="20">PT Licensing</a>
+      <a href="./" class="site-name"><img src="assets/pt-licensing-icon.png" alt="" class="site-logo" width="40" height="20">PT Licensing</a>
+      <a href="tel:+447795600885" class="header-call" aria-label="Call PT Licensing on 07795 600885"><span class="header-call__label">Call</span> 07795 600885</a>
       <nav class="site-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="/">Home</a></li>
+          <li><a href="./">Home</a></li>
           <li><a href="services.html">Services</a></li>
+          <li><a href="areas.html">Areas</a></li>
           <li><a href="fees.html">Fees</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -33,83 +55,77 @@
 
   <main>
     <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> &rsaquo; <span aria-current="page">Contact</span></nav>
       <h1>Contact PT Licensing</h1>
-
-      <section>
-        <h2>Get in touch</h2>
-        <p>
-          Tell us a little about your venue and what you need help with, and we
-          will get back to you to talk through the options.
-        </p>
-        <p>
-          <strong>Phone:</strong> <a href="tel:+447795600885">07795 600885</a><br>
-          <strong>Email:</strong> <a href="mailto:paul@ptlicensing.co.uk">paul@ptlicensing.co.uk</a>
-        </p>
-      </section>
-
+      <p class="lead">Tell us a little about your venue and what you need, and Paul will get back to you to talk through the options and confirm a fixed price.</p>
+      <p class="hero-buttons"><a href="tel:+447795600885" class="button">Call 07795 600885</a> <a href="https://wa.me/447795600885" class="button button--ghost" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p><strong>Email:</strong> <a href="mailto:paul@ptlicensing.co.uk">paul@ptlicensing.co.uk</a></p>
       <section>
         <h2>Send a message</h2>
-        <form action="https://formspree.io/f/moeerwgl" method="POST">
+        <form action="https://formspree.io/f/moeerwgl" method="POST" data-enquiry-form>
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
           <input type="hidden" name="_subject" value="New enquiry from the PT Licensing website">
-          <div class="form-row">
-            <label for="name">Your name</label>
-            <input type="text" id="name" name="name" autocomplete="name" required>
-          </div>
-
-          <div class="form-row">
-            <label for="email">Your email</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-          </div>
-
-          <div class="form-row">
-            <label for="phone">Phone number</label>
-            <input type="tel" id="phone" name="phone" autocomplete="tel">
-          </div>
-
-          <div class="form-row">
-            <label for="business">Business name</label>
-            <input type="text" id="business" name="business" autocomplete="organization">
-          </div>
-
+          <div class="form-row"><label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+          <div class="form-row"><label for="email">Your email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="form-row"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
+          <div class="form-row"><label for="business">Business name</label><input type="text" id="business" name="business" autocomplete="organization"></div>
+          <div class="form-row"><label for="location">Town or council area</label><input type="text" id="location" name="location"></div>
           <div class="form-row">
             <label for="licence-type">Licence type needed</label>
             <select id="licence-type" name="licence-type">
               <option value="">Please choose&hellip;</option>
               <option value="new-premises">New premises licence application</option>
-              <option value="personal">Personal licence application</option>
-              <option value="variation">Licence variation</option>
+              <option value="variation">Licence variation, DPS change or transfer</option>
               <option value="ten">Temporary Event Notice (TEN)</option>
+              <option value="personal">Personal licence application</option>
               <option value="review">Licence review or objection</option>
+              <option value="compliance">Compliance check</option>
               <option value="not-sure">Not sure / other</option>
             </select>
           </div>
-
-          <div class="form-row">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
-          </div>
-
-          <div class="form-row">
-            <button type="submit" class="button">Send message</button>
-          </div>
+          <div class="form-row"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <p class="form-error" hidden>Sorry, the message didn&rsquo;t send. Please call or email instead.</p>
+          <div class="form-row"><button type="submit" class="button">Send message</button></div>
         </form>
       </section>
-
       <section>
-        <h2>Service area</h2>
-        <p>
-          PT Licensing is based in Horsham and works with venues in Horsham and
-          across East and West Sussex, Kent, Surrey, Hampshire and London.
-        </p>
+        <h2>Areas we cover</h2>
+        <p>PT Licensing is based in Horsham and works with venues across <a href="licensing-consultant-sussex.html">East and West Sussex</a>, <a href="licensing-consultant-surrey.html">Surrey</a>, <a href="licensing-consultant-hampshire.html">Hampshire</a>, <a href="licensing-consultant-kent.html">Kent</a> and <a href="licensing-consultant-london.html">London</a>.</p>
       </section>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 PT Licensing. All rights reserved.</p>
-      <p><a href="contact.html">Contact</a> &middot; <a href="#" data-analytics-toggle>Turn off analytics</a></p>
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">PT Licensing</p>
+          <p>Premises and alcohol licensing consultant, based in Horsham, West Sussex.</p>
+          <p><a href="tel:+447795600885">07795 600885</a><br><a href="mailto:paul@ptlicensing.co.uk">paul@ptlicensing.co.uk</a></p>
+        </div>
+        <div>
+          <p class="footer-title">Services</p>
+          <ul class="footer-links">
+            <li><a href="premises-licence.html">Premises licences</a></li>
+            <li><a href="temporary-event-notices.html">Temporary Event Notices</a></li>
+            <li><a href="personal-licence.html">Personal licences</a></li>
+            <li><a href="licence-variations.html">Variations, DPS &amp; transfers</a></li>
+            <li><a href="licence-reviews.html">Reviews &amp; hearings</a></li>
+            <li><a href="premises-licence-cost.html">Premises licence costs</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Areas</p>
+          <ul class="footer-links">
+            <li><a href="licensing-consultant-sussex.html">Sussex</a></li>
+            <li><a href="licensing-consultant-surrey.html">Surrey</a></li>
+            <li><a href="licensing-consultant-hampshire.html">Hampshire</a></li>
+            <li><a href="licensing-consultant-kent.html">Kent</a></li>
+            <li><a href="licensing-consultant-london.html">London</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>&copy; 2026 PT Licensing. All rights reserved. &middot; <a href="#" data-analytics-toggle>Turn off analytics</a></p>
       <p class="analytics-note">This site uses Google Analytics to count visits and see which pages are most useful. It is not used for advertising.</p>
     </div>
   </footer>

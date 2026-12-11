@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,18 +13,55 @@
   <meta property="og:url" content="https://www.ptlicensing.co.uk/about.html">
   <meta property="og:image" content="https://www.ptlicensing.co.uk/assets/pt-licensing-logo.png">
   <meta property="og:locale" content="en_GB">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.ptlicensing.co.uk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About",
+      "item": "https://www.ptlicensing.co.uk/about.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Paul Thornton",
+  "jobTitle": "Licensing Consultant",
+  "worksFor": {
+    "@id": "https://www.ptlicensing.co.uk/#business"
+  },
+  "memberOf": {
+    "@type": "Organization",
+    "name": "Institute of Licensing"
+  }
+}
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container">
-      <a href="/" class="site-name"><img src="assets/pt-licensing-icon.png" alt="" class="site-logo" width="40" height="20">PT Licensing</a>
+      <a href="./" class="site-name"><img src="assets/pt-licensing-icon.png" alt="" class="site-logo" width="40" height="20">PT Licensing</a>
+      <a href="tel:+447795600885" class="header-call" aria-label="Call PT Licensing on 07795 600885"><span class="header-call__label">Call</span> 07795 600885</a>
       <nav class="site-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="/">Home</a></li>
+          <li><a href="./">Home</a></li>
           <li><a href="services.html">Services</a></li>
+          <li><a href="areas.html">Areas</a></li>
           <li><a href="fees.html">Fees</a></li>
-          <li><a href="about.html">About</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -33,7 +70,9 @@
 
   <main>
     <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> &rsaquo; <span aria-current="page">About</span></nav>
       <h1>About Paul Thornton</h1>
+
       <p class="lead">
         Hi, I&rsquo;m Paul Thornton, the person behind PT Licensing.
       </p>
@@ -125,8 +164,35 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 PT Licensing. All rights reserved.</p>
-      <p><a href="contact.html">Contact</a> &middot; <a href="#" data-analytics-toggle>Turn off analytics</a></p>
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">PT Licensing</p>
+          <p>Premises and alcohol licensing consultant, based in Horsham, West Sussex.</p>
+          <p><a href="tel:+447795600885">07795 600885</a><br><a href="mailto:paul@ptlicensing.co.uk">paul@ptlicensing.co.uk</a></p>
+        </div>
+        <div>
+          <p class="footer-title">Services</p>
+          <ul class="footer-links">
+            <li><a href="premises-licence.html">Premises licences</a></li>
+            <li><a href="temporary-event-notices.html">Temporary Event Notices</a></li>
+            <li><a href="personal-licence.html">Personal licences</a></li>
+            <li><a href="licence-variations.html">Variations, DPS &amp; transfers</a></li>
+            <li><a href="licence-reviews.html">Reviews &amp; hearings</a></li>
+            <li><a href="premises-licence-cost.html">Premises licence costs</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Areas</p>
+          <ul class="footer-links">
+            <li><a href="licensing-consultant-sussex.html">Sussex</a></li>
+            <li><a href="licensing-consultant-surrey.html">Surrey</a></li>
+            <li><a href="licensing-consultant-hampshire.html">Hampshire</a></li>
+            <li><a href="licensing-consultant-kent.html">Kent</a></li>
+            <li><a href="licensing-consultant-london.html">London</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>&copy; 2026 PT Licensing. All rights reserved. &middot; <a href="#" data-analytics-toggle>Turn off analytics</a></p>
       <p class="analytics-note">This site uses Google Analytics to count visits and see which pages are most useful. It is not used for advertising.</p>
     </div>
   </footer>
